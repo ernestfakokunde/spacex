@@ -34,11 +34,11 @@ const SignUp = () => {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center px-4">
+    <div className="min-h-screen flex items-center justify-center px-4 bg-gradient-to-br from-gray-900 via-gray-900 to-gray-800">
       <div className="w-full max-w-md">
         {/* Logo */}
         <div className="flex justify-center mb-8">
-          <div className="w-16 h-16 bg-linear-to-br from-orange-400 to-orange-600 rounded-3xl flex items-center justify-center">
+          <div className="w-16 h-16 bg-gradient-to-br from-blue-600 to-blue-500 rounded-2xl flex items-center justify-center shadow-lg">
             <span className="text-white text-4xl font-bold">A</span>
           </div>
         </div>
@@ -46,14 +46,14 @@ const SignUp = () => {
         {/* Header */}
         <div className="text-center mb-8">
           <h1 className="text-white text-2xl font-bold mb-2">Create your account</h1>
-          <p className="text-gray-400">Join AlphaFarm to get the latest airdrop insights and alphas</p>
+          <p className="text-gray-400 text-sm">Join to get the latest airdrop insights and alphas</p>
         </div>
 
         {/* Form */}
-        <form onSubmit={handleSubmit} className="bg-white rounded-lg shadow-xl p-8">
+        <form onSubmit={handleSubmit} className="bg-gray-800/50 backdrop-blur-sm border border-gray-700/50 rounded-xl shadow-xl p-8">
           {/* Username */}
           <div className="mb-6">
-            <label htmlFor="username" className="block text-gray-700 text-sm font-semibold mb-2">
+            <label htmlFor="username" className="block text-gray-300 text-sm font-semibold mb-2">
               Username
             </label>
             <div className="relative">
@@ -64,7 +64,7 @@ const SignUp = () => {
                 value={formData.username}
                 onChange={handleChange}
                 placeholder="Enter your username"
-                className="w-full px-4 py-3 bg-gray-100 border border-gray-200 rounded-lg focus:outline-none focus:bg-white focus:border-orange-400 transition placeholder:text-gray-400"
+                className="w-full px-4 py-3 bg-gray-700/50 border border-gray-600 rounded-lg text-white focus:outline-none focus:bg-gray-700 focus:border-blue-500 transition placeholder:text-gray-500"
                 required
               />
             </div>
@@ -72,7 +72,7 @@ const SignUp = () => {
 
           {/* Email */}
           <div className="mb-6">
-            <label htmlFor="email" className="block text-gray-700 text-sm font-semibold mb-2">
+            <label htmlFor="email" className="block text-gray-300 text-sm font-semibold mb-2">
               Email
             </label>
             <div className="relative">
@@ -83,7 +83,7 @@ const SignUp = () => {
                 value={formData.email}
                 onChange={handleChange}
                 placeholder="Enter your email"
-                className="w-full px-4 py-3 placeholder:text-gray-400 bg-gray-100 border border-gray-200 rounded-lg focus:outline-none focus:bg-white focus:border-orange-400 transition"
+                className="w-full px-4 py-3 placeholder:text-gray-500 bg-gray-700/50 border border-gray-600 rounded-lg text-white focus:outline-none focus:bg-gray-700 focus:border-blue-500 transition"
                 required
               />
             </div>
@@ -91,7 +91,7 @@ const SignUp = () => {
 
           {/* Password */}
           <div className="mb-6">
-            <label htmlFor="password" className="block text-gray-700 text-sm font-semibold mb-2">
+            <label htmlFor="password" className="block text-gray-300 text-sm font-semibold mb-2">
               Password
             </label>
             <div className="relative">
@@ -102,7 +102,7 @@ const SignUp = () => {
                 value={formData.password}
                 onChange={handleChange}
                 placeholder="Enter your password"
-                className="w-full placeholder:text-gray-400 px-4 py-3 bg-gray-100 border border-gray-200 rounded-lg focus:outline-none focus:bg-white focus:border-orange-400 transition"
+                className="w-full placeholder:text-gray-500 px-4 py-3 bg-gray-700/50 border border-gray-600 rounded-lg text-white focus:outline-none focus:bg-gray-700 focus:border-blue-500 transition"
                 required
               />
             </div>
@@ -110,7 +110,7 @@ const SignUp = () => {
 
           {/* Confirm Password */}
           <div className="mb-6">
-            <label htmlFor="confirmPassword" className="block text-gray-700 text-sm font-semibold mb-2">
+            <label htmlFor="confirmPassword" className="block text-gray-300 text-sm font-semibold mb-2">
               Confirm Password
             </label>
             <div className="relative">
@@ -121,7 +121,7 @@ const SignUp = () => {
                 value={formData.confirmPassword}
                 onChange={handleChange}
                 placeholder="Confirm your password"
-                className="w-full placeholder:text-gray-400 px-4 py-3 bg-gray-100 border border-gray-200 rounded-lg focus:outline-none focus:bg-white focus:border-orange-400 transition"
+                className="w-full placeholder:text-gray-500 px-4 py-3 bg-gray-700/50 border border-gray-600 rounded-lg text-white focus:outline-none focus:bg-gray-700 focus:border-blue-500 transition"
                 required
               />
             </div>
@@ -130,7 +130,7 @@ const SignUp = () => {
           {/* Sign Up Button */}
           <button
             type="submit"
-            className="w-full bg-linear-to-r from-orange-400 to-orange-500 text-white font-bold py-3 rounded-lg hover:from-orange-500 hover:to-orange-600 transition duration-200"
+            className="w-full bg-gradient-to-r from-blue-600 to-blue-500 text-white font-bold py-3 rounded-lg hover:from-blue-500 hover:to-blue-400 transition duration-200 shadow-lg shadow-blue-500/20"
           >
             Sign Up
           </button>
@@ -139,7 +139,7 @@ const SignUp = () => {
         {/* Sign In Link */}
         <p className="text-center text-gray-400 mt-6">
           Already have an account?{" "}
-          <Link to="/signin" className="text-orange-400 hover:text-orange-300 font-semibold">
+          <Link to="/signIn" className="text-blue-400 hover:text-blue-300 font-semibold">
             Sign In
           </Link>
         </p>
